@@ -1,0 +1,39 @@
+body {
+  text-align: center;
+  font-family: Arial;
+}
+
+video {
+  width: 400px;
+  transform: scaleX(-1);
+  border: 2px solid black;
+}
+
+#cursor {
+  width: 20px;
+  height: 20px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+  pointer-events: none;
+  transition: 0.05s linear;
+}
+
+.scroll-area {
+  margin-top: 30px;
+  border: 2px solid black;
+  height: 300px;
+  overflow-y: scroll;
+}
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  margin: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:active {
+  transform: scale(0.9);
+  background: lightgreen;
+}
